@@ -43,3 +43,6 @@ qa/
 qa-live/
 *.log
 qa-local-baseline/
+
+.vercel
+.env*
