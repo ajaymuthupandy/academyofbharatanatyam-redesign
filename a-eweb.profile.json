@@ -1,0 +1,72 @@
+{
+  "site": "academyofbharatanatyam",
+  "originalUrl": "https://academyofbharatanatyam.com",
+  "originalDomain": "academyofbharatanatyam.com",
+  "siteType": "single-page",
+  "industry": "classical dance academy",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": {
+    "logoFont": "Playfair Display",
+    "allowed": [
+      "Playfair Display",
+      "League Spartan"
+    ],
+    "maxFamilies": 2
+  },
+  "colours": {
+    "brand": [
+      "#15110e",
+      "#9a5530"
+    ],
+    "maxBrandColours": 2
+  },
+  "header": {
+    "behaviour": "sticky",
+    "navMinPx": 16
+  },
+  "layout": {
+    "maxSideMarginPx": 64,
+    "maxSectionPaddingPx": 96,
+    "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true,
+    "sectionsFitOneScreen": "single-page",
+    "exemptSelectors": []
+  },
+  "content": {
+    "copy": "short",
+    "allowEyebrows": false,
+    "allowNumberLabels": false
+  },
+  "motion": {
+    "scrollAnimations": "rich",
+    "allowPinnedSections": false,
+    "allowCursorEffects": false,
+    "heroVideoControls": false,
+    "heroEffect": "exploded-view fragments (intro, pointer, slide swap, scroll scrub)"
+  },
+  "images": {
+    "allowGeneratedImages": false
+  },
+  "design": {
+    "primary": "Luxury Editorial",
+    "supporting": [
+      "Dark Luxury stage sections",
+      "3D / Spatial UI"
+    ],
+    "layout": [
+      "Split-Screen hero",
+      "Asymmetric grid"
+    ],
+    "interaction": [
+      "3D flip cards",
+      "Scroll-driven 3D spiral gallery",
+      "Hero 3D image flip + tilt"
+    ]
+  },
+  "notes": [
+    "User asked for image flip animations and a spiral gallery; sticky header for single-page nav.",
+    "2026-12-11 user: 'do not use multiple fonts style use only 2' -> Playfair Display (logo wordmark) for headings + League Spartan (logo 'ESTD. 1948') for text; no italics.",
+    "User viewport is 1536x776 (125% scaling on 1920x1080) - always test it."
+  ]
+}

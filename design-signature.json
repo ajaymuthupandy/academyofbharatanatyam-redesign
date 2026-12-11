@@ -1,0 +1,13 @@
+{
+  "site": "academyofbharatanatyam",
+  "date": "2026-12-11",
+  "style": "Luxury Editorial",
+  "supporting": ["Dark Luxury stage sections", "3D / Spatial UI"],
+  "fonts": ["Playfair Display"],
+  "colours": ["#f6efe4 ivory", "#15110e ink", "#9a5530 bronze"],
+  "hero": "split: ivory kinetic serif title + stats | full-height photo with auto 3D Y-flip between images and pointer tilt",
+  "layout": ["split hero", "5-column flip-card row", "dark split with tilted archival photo deck", "dark 3D scroll/drag helix gallery", "list + 3D-flip preview", "image + 3x2 tile grid + FAQ", "image + title row + 2 sand cards with map"],
+  "motifs": ["bronze Nataraja watermark", "italic bronze emphasis word in titles"],
+  "components": ["3D flip cards (hover/tap)", "CSS 3D spiral helix gallery with lightbox", "flip-transition production preview", "counting stats", "sticky opaque header"],
+  "interaction": ["Lenis smooth scroll", "GSAP ScrollTrigger once-reveals", "no pins"]
+}
